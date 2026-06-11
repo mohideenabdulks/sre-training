@@ -2,11 +2,14 @@ name: AI PR Review
 
 on:
   pull_request:
-    types: [opened]
+    types: [opened, synchronize]
 
 jobs:
   review:
     runs-on: ubuntu-latest
     steps:
-      - name: Call AI
-        run: echo "AI Review Triggered"
+      - name: AI Review Simulation
+        run: |
+          echo "Analyzing PR..."
+          echo "Checking for best practices..."
+          echo "Suggest improvements in code structure"
