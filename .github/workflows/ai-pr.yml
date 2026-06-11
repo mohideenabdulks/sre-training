@@ -1,0 +1,15 @@
+name: AI PR Review
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: AI Review Simulation
+        run: |
+          echo "Analyzing PR..."
+          echo "Checking for best practices..."
+          echo "Suggest improvements in code structure"
