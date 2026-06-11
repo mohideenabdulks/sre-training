@@ -1,0 +1,12 @@
+name: AI PR Review
+
+on:
+  pull_request:
+    types: [opened]
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call AI
+        run: echo "AI Review Triggered"
